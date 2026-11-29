@@ -1,6 +1,7 @@
 # Gerenciador de Tarefas (React)
 
 Aplicação React para adicionar tarefas, marcá-las como concluídas e filtrá-las por status (Todas, Concluídas, Pendentes).
+<img width="1898" height="811" alt="image" src="https://github.com/user-attachments/assets/e5cadfb4-2999-45e3-b1ac-7b93ee0277e8" />
 
 ## Como executar
 
