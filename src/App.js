@@ -8,7 +8,8 @@ function App() {
   return (
     <TarefasProvider>
       <div className="container">
-        <h1>Gerenciador de Tarefas</h1>
+        <h1>🌈 Gerenciador de Tarefas</h1>
+        <p className="subtitulo">Organize seu dia com mais cor! ✨</p>
         <FormularioTarefa />
         <Filtros />
         <ListaDeTarefas />

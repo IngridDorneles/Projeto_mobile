@@ -16,7 +16,7 @@ function ListaDeTarefas() {
   const totalConcluidas = tarefas.filter((t) => t.concluida).length;
 
   if (tarefasFiltradas.length === 0) {
-    return <p className="vazio">Nenhuma tarefa para exibir.</p>;
+    return <p className="vazio">🌸 Nenhuma tarefa por aqui. Que tal adicionar uma?</p>;
   }
 
   return (
@@ -29,6 +29,9 @@ function ListaDeTarefas() {
       <p className="resumo">
         {totalConcluidas} de {tarefas.length} tarefa(s) concluída(s)
       </p>
+      {tarefas.length > 0 && totalConcluidas === tarefas.length && (
+        <p className="parabens">🎉 Parabéns! Você concluiu todas as tarefas!</p>
+      )}
     </>
   );
 }

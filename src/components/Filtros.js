@@ -2,9 +2,9 @@ import React from 'react';
 import { useTarefas } from '../context/TarefasContext';
 
 const OPCOES = [
-  { valor: 'todas', rotulo: 'Todas' },
-  { valor: 'concluidas', rotulo: 'Concluídas' },
-  { valor: 'pendentes', rotulo: 'Pendentes' },
+  { valor: 'todas', rotulo: '📋 Todas' },
+  { valor: 'concluidas', rotulo: '✅ Concluídas' },
+  { valor: 'pendentes', rotulo: '⏳ Pendentes' },
 ];
 
 function Filtros() {
